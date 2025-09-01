@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control - Dast.edu</title>
+    <!-- Tailwind CSS CDN para el estilo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Boxicons para los iconos -->
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <!-- Fuente Inter para la tipografía -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex min-h-screen">
+    
+    <!-- Sidebar -->
+    <aside class="sidebar bg-white w-64 p-6 shadow-xl flex flex-col h-full sticky top-0 rounded-2xl m-4">
+        <div class="logo text-green-600 font-extrabold text-3xl mb-10">Dast.edu</div>
+        <nav class="nav-menu">
+            <ul>
+                <li class="mb-4">
+                    <a href="#" class="flex items-center p-3 rounded-xl text-green-600 bg-green-50 font-semibold transition-all duration-200 hover:bg-green-100">
+                        <i class='bx bxs-dashboard text-2xl mr-4'></i>
+                        Panel de control
+                    </a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="flex items-center p-3 rounded-xl text-gray-600 transition-all duration-200 hover:bg-gray-100">
+                        <i class='bx bx-search text-2xl mr-4'></i>
+                        Explorar
+                    </a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="flex items-center p-3 rounded-xl text-gray-600 transition-all duration-200 hover:bg-gray-100">
+                        <i class='bx bx-book-bookmark text-2xl mr-4'></i>
+                        Mis cursos
+                    </a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="flex items-center p-3 rounded-xl text-gray-600 transition-all duration-200 hover:bg-gray-100">
+                        <i class='bx bx-cog text-2xl mr-4'></i>
+                        Configuración
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content flex-grow p-8">
+        <header class="header-main flex justify-between items-center mb-8 bg-white p-4 rounded-xl shadow-md">
+            <div class="search-bar relative w-full max-w-lg">
+                <input type="text" placeholder="Buscar cursos, temas..." class="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-green-400">
+                <i class='bx bx-search absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-2xl'></i>
+            </div>
+            <div class="header-user flex items-center space-x-4">
+                <i class='bx bx-bell text-2xl text-gray-600 cursor-pointer hover:text-green-500'></i>
+                <div class="user-avatar w-10 h-10 bg-green-500 rounded-full flex items-center justify-center font-bold text-white">DH</div>
+            </div>
+        </header>
+
+        <!-- Sección: Continúa aprendiendo -->
+        <section class="section mb-8">
+            <h2 class="text-2xl font-bold mb-4">Continúa aprendiendo</h2>
+            <div class="card-container flex flex-wrap -mx-3">
+                <!-- Tarjeta 1: Fundamentos de Bioinformática -->
+                <div class="w-full sm:w-1/2 px-3 mb-6">
+                    <div class="course-card bg-white p-6 rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:scale-105">
+                        <div class="card-image-wrapper h-40 rounded-xl overflow-hidden mb-4">
+                            <img src="https://placehold.co/600x300/5E407C/FFFFFF?text=DNA" alt="Fundamentos de Bioinformática" class="w-full h-full object-cover">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="text-lg font-semibold mb-1">Fundamentos de Bioinformática</h3>
+                            <p class="teacher text-gray-500 text-sm mb-3">Dr. Dany Higuita</p>
+                            <p class="progress-text text-gray-700 text-sm mb-2">Progreso: 70%</p>
+                            <div class="progress-bar h-2 bg-gray-200 rounded-full overflow-hidden mb-4">
+                                <div class="progress-fill h-full bg-green-500 rounded-full" style="width: 70%;"></div>
+                            </div>
+                            <button class="btn w-full p-3 rounded-xl bg-green-500 text-white font-semibold transition-colors duration-200 hover:bg-green-600">Continuar aprendiendo</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tarjeta 2: Geomática y Ciencia de Datos -->
+                <div class="w-full sm:w-1/2 px-3 mb-6">
+                    <div class="course-card bg-white p-6 rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:scale-105">
+                        <div class="card-image-wrapper h-40 rounded-xl overflow-hidden mb-4">
+                            <img src="https://placehold.co/600x300/4B89B9/FFFFFF?text=Mapa" alt="Geomática y Ciencia de Datos" class="w-full h-full object-cover">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="text-lg font-semibold mb-1">Geomática y Ciencia de Datos</h3>
+                            <p class="teacher text-gray-500 text-sm mb-3">Dr. Dany Higuita</p>
+                            <p class="progress-text text-gray-700 text-sm mb-2">Progreso: 20%</p>
+                            <div class="progress-bar h-2 bg-gray-200 rounded-full overflow-hidden mb-4">
+                                <div class="progress-fill h-full bg-green-500 rounded-full" style="width: 20%;"></div>
+                            </div>
+                            <button class="btn w-full p-3 rounded-xl bg-green-500 text-white font-semibold transition-colors duration-200 hover:bg-green-600">Continuar aprendiendo</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Cursos recomendados -->
+        <section class="section mb-8">
+            <h2 class="text-2xl font-bold mb-4">Cursos recomendados</h2>
+            <div class="card-container flex flex-wrap -mx-3">
+                <!-- Tarjeta 3: Secuenciación de DNA y Transcriptómica -->
+                <div class="w-full sm:w-1/3 px-3 mb-6">
+                    <div class="course-card bg-white p-6 rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:scale-105">
+                        <div class="card-image-wrapper h-40 rounded-xl overflow-hidden mb-4">
+                            <img src="https://placehold.co/600x300/666666/FFFFFF?text=Secuenciación" alt="Secuenciación de DNA y Transcriptómica" class="w-full h-full object-cover">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="text-lg font-semibold mb-1">Secuenciación de DNA y Transcriptómica</h3>
+                            <p class="teacher text-gray-500 text-sm mb-3">Dr. Dany Higuita</p>
+                            <p class="progress-text text-gray-700 text-sm mb-2">Progreso: 0%</p>
+                            <div class="progress-bar h-2 bg-gray-200 rounded-full overflow-hidden mb-4"></div>
+                            <button class="btn w-full p-3 rounded-xl bg-gray-100 text-gray-600 font-semibold transition-colors duration-200 hover:bg-gray-200">Iniciar curso</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tarjeta 4: Biología Computacional Avanzada -->
+                <div class="w-full sm:w-1/3 px-3 mb-6">
+                    <div class="course-card bg-white p-6 rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:scale-105">
+                        <div class="card-image-wrapper h-40 rounded-xl overflow-hidden mb-4">
+                            <img src="https://placehold.co/600x300/333333/FFFFFF?text=Computación" alt="Biología Computacional Avanzada" class="w-full h-full object-cover">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="text-lg font-semibold mb-1">Biología Computacional Avanzada</h3>
+                            <p class="teacher text-gray-500 text-sm mb-3">Dr. Dany Higuita</p>
+                            <p class="progress-text text-gray-700 text-sm mb-2">Progreso: 0%</p>
+                            <div class="progress-bar h-2 bg-gray-200 rounded-full overflow-hidden mb-4"></div>
+                            <button class="btn w-full p-3 rounded-xl bg-gray-100 text-gray-600 font-semibold transition-colors duration-200 hover:bg-gray-200">Iniciar curso</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tarjeta 5: Machine Learning en Biología -->
+                <div class="w-full sm:w-1/3 px-3 mb-6">
+                    <div class="course-card bg-white p-6 rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:scale-105">
+                        <div class="card-image-wrapper h-40 rounded-xl overflow-hidden mb-4">
+                            <img src="https://placehold.co/600x300/2E7D32/FFFFFF?text=Aprendizaje Automático" alt="Machine Learning en Biología" class="w-full h-full object-cover">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="text-lg font-semibold mb-1">Machine Learning en Biología</h3>
+                            <p class="teacher text-gray-500 text-sm mb-3">Dr. Dany Higuita</p>
+                            <p class="progress-text text-gray-700 text-sm mb-2">Progreso: 0%</p>
+                            <div class="progress-bar h-2 bg-gray-200 rounded-full overflow-hidden mb-4"></div>
+                            <button class="btn w-full p-3 rounded-xl bg-gray-100 text-gray-600 font-semibold transition-colors duration-200 hover:bg-gray-200">Iniciar curso</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Cursos completados -->
+        <section class="section mb-8">
+            <h2 class="text-2xl font-bold mb-4">Cursos completados</h2>
+            <div class="card-container flex flex-wrap -mx-3">
+                <!-- Tarjeta 6: Análisis de Estructuras Proteicas -->
+                <div class="w-full sm:w-1/3 px-3 mb-6">
+                    <div class="course-card bg-white p-6 rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:scale-105">
+                        <div class="card-image-wrapper h-40 rounded-xl overflow-hidden mb-4">
+                            <img src="https://placehold.co/600x300/B6D36C/FFFFFF?text=Proteínas" alt="Análisis de Estructuras Proteicas" class="w-full h-full object-cover">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="text-lg font-semibold mb-1">Análisis de Estructuras Proteicas</h3>
+                            <p class="teacher text-gray-500 text-sm mb-3">Dr. Dany Higuita</p>
+                            <p class="progress-text text-gray-700 text-sm mb-2">100% completado</p>
+                            <div class="progress-bar h-2 bg-gray-200 rounded-full overflow-hidden mb-4">
+                                <div class="progress-fill h-full bg-blue-500 rounded-full" style="width: 100%;"></div>
+                            </div>
+                            <button class="btn w-full p-3 rounded-xl bg-blue-500 text-white font-semibold transition-colors duration-200 hover:bg-blue-600">Completado</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Resumen del progreso -->
+        <section class="section mb-8">
+            <h2 class="text-2xl font-bold mb-4">Resumen de tu progreso</h2>
+            <div class="summary-container flex flex-wrap bg-white p-6 rounded-2xl shadow-xl">
+                <div class="summary-item flex flex-col items-center justify-center p-4 rounded-xl flex-1">
+                    <span class="count text-4xl font-extrabold text-green-500 mb-1">2</span>
+                    <span class="label text-gray-500 text-sm">Cursos en progreso</span>
+                </div>
+                <div class="summary-item flex flex-col items-center justify-center p-4 rounded-xl flex-1">
+                    <span class="count text-4xl font-extrabold text-blue-500 mb-1">1</span>
+                    <span class="label text-gray-500 text-sm">Cursos completados</span>
+                </div>
+                <div class="summary-item flex flex-col items-center justify-center p-4 rounded-xl flex-1">
+                    <span class="count text-4xl font-extrabold text-gray-700 mb-1">5</span>
+                    <span class="label text-gray-500 text-sm">Total de cursos</span>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
